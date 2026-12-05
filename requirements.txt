@@ -1,7 +1,8 @@
 fastapi
-uvicorn
+uvicorn[standard]
 httpx
 requests
 pycryptodome
 protobuf
 urllib3
+uvloop
