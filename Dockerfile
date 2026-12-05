@@ -12,4 +12,4 @@ COPY notex.py .
 
 EXPOSE 8080
 
-CMD ["python", "-m", "uvicorn", "notex:app", "--host", "0.0.0.0", "--port", "8080"]
+CMD ["python", "notex.py"]
