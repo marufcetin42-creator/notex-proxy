@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: notex-proxy
+    runtime: python
+    buildCommand: pip install -r requirements.txt
+    startCommand: python notex.py
+    envVars:
+      - key: PUBLIC_URL
+        value: https://notex-proxy.onrender.com
+      - key: PORT
+        value: 8080
+    autoDeploy: true
